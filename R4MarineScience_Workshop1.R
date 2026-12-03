@@ -125,5 +125,86 @@ biological_signal <- penguins %>%
 
 
 # Step 1.9 Intergrating grammar with visual diagnostics in qmd ####
+# Challenge: Visualizing body size and shape 
 
+## a) Summary table  ####
+# Calculate mean body mass for each species and island
+# Use; pipe data to group_by() and summarise()
+library(ggplot2)
+summary_table <- penguins %>%
+  group_by(species, island) %>%
+  summarise(
+    sample_size = n(), # Count total individuals per category
+    mean_mass_g = mean(body_mass_g, na.rm = TRUE), # Calculate mean ignoring missing cells
+    sd_mass_g = sd(body_mass_g, na.rm = TRUE) # Standard deviation calculation
+  )
+summary_table
+## b) Visualization  ####
+# use; pipe same dataset into ggplot(); 
+# create boxplot; body_mass_g by species
+# island map to fill or facet_wrap()
+penguins %>%
+  ggplot(aes(
+    x = species, 
+    y = body_mass_g, 
+    fill = island)) +
+  geom_boxplot() +
+  labs(
+    x = "Penguin Species", 
+    y = "Body Mass (g)", 
+    fill = "island"
+  ) +
+  theme_minimal ()
+
+
+# 1.9.1 Wrangling and plotting in parallel ####
+
+# 1.9.2 Piping directly to visualization ####
+
+## a) Piping summarise to ggplot() ####
+# Pipe directly from aggregation to plotting with error bars
+mass_compare_plot <- penguins |>
+  group_by(species, island) |>
+  summarise(
+    mean_mass = mean(body_mass_g, na.rm = TRUE),
+    sd_mass = sd(body_mass_g, na.rm = TRUE),
+    n = n(),
+    .groups = "drop"
+  ) |>
+  ggplot(aes(x = species, y = mean_mass, colour = island)) +
+  geom_point(size = 3) +
+  geom_errorbar(aes(ymin = mean_mass - sd_mass,
+                    ymax = mean_mass + sd_mass), 
+                width = 0.2) +
+  labs(title = "Mean Body Mass by Species and Island",
+       subtitle = "Error bars represent standard deviation", 
+       y = "Mean Body Mass",
+       x = "Species") +
+  theme_minimal()
+
+mass_compare_plot
+## b) Create a new plot ####
+# swapping sd_mass (standard deviation) for standard error; 
+# divide sd by the square root of n (sd/sqrt(n))
+mass_compare_plot_se <- penguins |>
+  group_by(species, island) |>
+  summarise(
+    mean_mass = mean(body_mass_g, na.rm = TRUE),
+    sd_mass = sd(body_mass_g, na.rm = TRUE),
+    n = sum(!is.na(body_mass_g)),
+    se_mass = sd_mass/sqrt(n),
+    .groups = "drop"
+  ) |>
+  ggplot(aes(x = species, y = mean_mass, colour = island)) +
+  geom_point(size = 3) +
+  geom_errorbar(aes(ymin = mean_mass - se_mass,
+                    ymax = mean_mass + se_mass), 
+                width = 0.2) +
+  labs(title = "Mean Body Mass by Species and Island",
+       subtitle = "Error bars represent standard error", 
+       y = "Mean Body Mass",
+       x = "Species") +
+  theme_minimal()
+
+mass_compare_plot_se
 
