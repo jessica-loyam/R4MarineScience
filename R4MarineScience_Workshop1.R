@@ -76,3 +76,54 @@ biscoe_gentoo <- filter(
 ## d)  Matching muliple targets ####
 sub_islands <- filter(penguins, island %in% c("Dream", "Torgersen"))
 
+
+
+# 1.7.3 Ordering sequences with arrange() ####
+
+## a) Sort by ascending ####
+lightest_first <- arrange(penguins, body_mass_g)
+## b) Sort by descending via desc() ####
+heaviest_first <- arrange(penguins, desc(body_mass_g))
+## c) Nested sorting (by group), sorted by descending length ####
+stratified_morphology <- arrange(penguins, species, desc(bill_length_mm))
+
+# 1.7.4 Introducing pipes (|>) ####
+# Instead of creating variables for another string, using pipe passes data through transformations in a single linear flow.
+
+# 1.7.5 Computing new attributes with mutate() ####
+
+## a) Calculate morphological ratio ####
+penguin_ratios <- penguins |>
+  mutate(body_mass_kg = body_mass_g / 1000, # Convert grams to kilograms
+         bill_ratio = bill_length_mm / bill_depth_mm # Bill ratio
+  )
+glimpse(penguin_ratios)
+
+
+
+# Step 1.8 Data aggregation and ecological summarisation ####
+# Viewing the data as a whole to identify the story such as allometry
+# Achieved by using both group_by() and summarise()
+# Groups according to interest then summaerising these groups 
+
+## a) Grouping by species  ####
+grouped_penguins <- group_by(penguins, species)
+## b) Generating summary metrix from these groups ####
+species_mass_summary <- summarise(
+  grouped_penguins,
+  mean_mass_g = mean(body_mass_g)
+)
+## c) Delearing missing values to be dropped using na.rm = True  ####
+biological_signal <- penguins %>%
+  group_by(species, sex) %>%
+  summarise(
+    sample_size = n(), # Count total individuals per category
+    mean_mass_g = mean(body_mass_g, na.rm = TRUE), # Calculate mean ignoring missing cells
+    sd_mass_g = sd(body_mass_g, na.rm = TRUE) # Standard deviation calculation
+  )
+
+
+
+# Step 1.9 Intergrating grammar with visual diagnostics in qmd ####
+
+
