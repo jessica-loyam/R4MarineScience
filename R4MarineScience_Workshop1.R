@@ -143,7 +143,7 @@ summary_table
 # use; pipe same dataset into ggplot(); 
 # create boxplot; body_mass_g by species
 # island map to fill or facet_wrap()
-penguins %>%
+penguins_boxplot <- penguins %>%
   ggplot(aes(
     x = species, 
     y = body_mass_g, 
@@ -186,7 +186,7 @@ mass_compare_plot
 ## b) Create a new plot ####
 # swapping sd_mass (standard deviation) for standard error; 
 # divide sd by the square root of n (sd/sqrt(n))
-mass_compare_plot_se <- penguins |>
+ mass_summary_table_se <- penguins |>
   group_by(species, island) |>
   summarise(
     mean_mass = mean(body_mass_g, na.rm = TRUE),
@@ -194,7 +194,8 @@ mass_compare_plot_se <- penguins |>
     n = sum(!is.na(body_mass_g)),
     se_mass = sd_mass/sqrt(n),
     .groups = "drop"
-  ) |>
+  ) 
+mass_compare_plot_se <-  mass_summary_table_se |>
   ggplot(aes(x = species, y = mean_mass, colour = island)) +
   geom_point(size = 3) +
   geom_errorbar(aes(ymin = mean_mass - se_mass,
@@ -207,4 +208,48 @@ mass_compare_plot_se <- penguins |>
   theme_minimal()
 
 mass_compare_plot_se
+
+
+
+# Step 1.10 Saving, exporting, and version milestone ####
+
+## a) Create output directories if they don't exist ####
+if (!dir.exists("outputs/figures")) dir.create("outputs/figures") # folder for figs
+if (!dir.exists("outputs/tables")) dir.create("outputs/tables") # folder for tables
+if (!dir.exists("Rdata")) dir.create("Rdata") # folder for Rdata objects
+
+# From Challenge 1 and 2  ####
+
+## a) Tables  ####
+# CSV; colleborators that dont use R
+# Exporting summary table as  universal text file (CSV)
+write_csv(summary_table,"outputs/tables/penguin_species_summary_table.csv")
+## b) RDS object; preserves my exact vector configs (i.e. numeric type definitions, col type) ####
+saveRDS(summary_table, "outputs/tables/penguin_species_summary_table.rds")
+## c) Figures ####
+# ggplot built-function; ggsave()
+ggsave("outputs/figures/mass_boxplot.png",
+       plot = penguins_boxplot,
+       width = 120, 
+       height = 120,
+       units = "mm",
+       dpi = 300)
+
+# From Challenge; last two ####
+
+## a) Tables ####
+# CSV; colleborators that dont use R
+# Exporting summary table as  universal text file (CSV)
+write_csv(mass_summary_table_se,"outputs/tables/penguin_species_mass_summary.csv")
+## b) RDS object; preserves my exact vector configs (i.e. numeric type definitions, col type) ####
+saveRDS(mass_summary_table_se, "outputs/tables/penguin_species_mass_summary.rds")
+## c) Figures  ####
+# ggplot built-function; ggsave()
+ggsave("outputs/figures/mass_compare_plot.png",
+       plot = mass_compare_plot_se,
+       width = 120, 
+       height = 120,
+       units = "mm",
+       dpi = 300)
+
 
