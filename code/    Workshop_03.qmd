@@ -1,0 +1,269 @@
+---
+title: "Workshop 3: Plot Deconstruction"
+author: "Jessica Loyam"
+format:
+  html:
+    theme: cosmo
+    embed-resources: true
+    toc: true
+    code-fold: true
+    fig-width: 8
+    fig-height: 6
+    fig-align: center
+    out-width: "90%"
+editor: visual
+---
+
+# Exercise 1: Plot Deconstruction
+
+```{r}
+#| label: setup
+#| message: false
+#| warning: false
+
+# Load required packages
+library(tidyverse)
+library(readxl)
+
+# Create output directories
+dir.create("../outputs/workshop3/figures",
+           recursive = TRUE, showWarnings = FALSE)
+
+dir.create("../outputs/workshop3/tables",
+           recursive = TRUE, showWarnings = FALSE)
+```
+
+## Part 1: Data Selection
+
+Figure 2 from Pauly and Zeller (2016) was selected because of my interest in fisheries science and understanding how global marine fisheries catches have changed over time. The figure also provides an opportunity to improve how different catch estimates are presented and compared.
+
+![Original Figure 2 from Pauly and Zeller (2016).](../data/workshop3/pauly_zeller_figure2.png){width="85%"}
+
+**Original article:** <https://doi.org/10.1038/ncomms10244>
+
+**Data repository:** <https://doi.org/10.5061/dryad.4s4t1>
+
+## Part 2: Visual Critique
+
+### The Message
+
+The figure shows changes in global marine fisheries catches and catch per person between 1950 and 2010. Global catches increased until the mid-1990s, after which a decline can be seen. The figure also shows how including or excluding discarded catch affects the estimated catches.
+
+### The Flaws
+
+1.  The use of two y-axes with different units makes it difficult to follow and compare the trends.
+
+2.  Some of the lines have similar colors, making it difficult to distinguish between them. The labels and arrows within the graph also make it look crowded.
+
+### Proposed Improvements
+
+To improve the figure, total catch and catch per person will be displayed in two separate panels. Different colors and line types will be used to distinguish the trends. A legend will also be included instead of placing labels and arrows within the graph.
+
+## Part 3: Plot Deconstruction
+
+Data Import
+
+```{r}
+# Import original dataset
+catch_raw <- read_excel(
+  "../data/workshop3/global_fisheries_catch.xlsx",
+  sheet = "Fig. 2 data"
+)
+
+# Inspect original dataset
+glimpse(catch_raw)
+head(catch_raw)
+dim(catch_raw)
+
+# Data quality checks
+colSums(is.na(catch_raw))
+sum(duplicated(catch_raw))
+sum(duplicated(catch_raw$Year))
+range(catch_raw$Year)
+setdiff(1950:2010, catch_raw$Year) 
+```
+
+The dataset contained 61 annual observations from 1950 to 2010. No missing values, duplicated observations or missing years were identified. Therefore, all observations were retained for the reconstruction of the figure.
+
+## Part 4: Plot Reconstruction
+
+### Data Wrangling
+
+```{r}
+# Rename columns and convert catch to million tonnes
+catch_clean <- catch_raw |>
+  rename(
+    year = Year,
+    per_person_with_discards =
+      `Seafood caught per person including discards (kg/person)`,
+    per_person_without_discards =
+      `Seafood caught per person without discards (kg/person)`,
+    catch_with_discards =
+      `Reconstructed catch including discards (t)`,
+    catch_without_discards =
+      `Reconstructed catch without discards (t)`,
+    catch_excluding_regions =
+      `Reconstructed catch excluding US, NZ, Australia and western Europe (without discard) (t)`
+  ) |>
+  mutate(
+    across(
+      c(catch_with_discards,
+        catch_without_discards,
+        catch_excluding_regions),
+      ~ .x / 1e6
+    )
+  )
+
+glimpse(catch_clean)
+head(catch_clean)
+```
+
+### Reshaping the data
+
+```{r}
+# Convert data from wide to long format
+catch_long <- catch_clean |>
+  pivot_longer(
+    cols = -year,
+    names_to = "indicator",
+    values_to = "value"
+  )
+# Inspect reshaped dataset
+glimpse(catch_long)
+# Check the number of observations per indicator
+catch_long |>
+  count(indicator)
+```
+
+### Assign labels and create panel groups
+
+```{r}
+# Group indicators according to their units
+catch_long <- catch_long |>
+  mutate(
+    panel = case_when(
+      str_starts(indicator, "per_person") ~
+        "B. Seafood caught per person (kg/person)",
+      TRUE ~
+        "A. Reconstructed catch (million tonnes)"
+    ),
+    
+    # Assign descriptive labels
+    indicator_label = case_when(
+      indicator == "catch_with_discards" ~
+        "Including discards",
+      indicator == "catch_without_discards" ~
+        "Excluding discards",
+      indicator == "catch_excluding_regions" ~
+        "Excluding selected regions and discards",
+      indicator == "per_person_with_discards" ~
+        "Including discards",
+      indicator == "per_person_without_discards" ~
+        "Excluding discards"
+    )
+  )
+
+# Check panel groups
+catch_long |>
+  count(panel, indicator_label)
+```
+
+### Improved Visualisation
+
+```{r}
+#| label: improved-figure
+#| fig-width: 9
+#| fig-height: 7
+#| out-width: "100%"
+#| fig-align: center
+#| dpi: 150
+# Reconstruct the original figure using separate panels
+catch_plot <- catch_long |>
+  ggplot(aes(
+    x = year,
+    y = value,
+    colour = indicator_label,
+    linetype = indicator_label
+  )) +
+  geom_line(linewidth = 0.9) +
+  facet_wrap(
+    ~ panel,
+    scales = "free_y",
+    ncol = 1
+  ) +
+  scale_colour_manual(
+    values = c(
+      "Including discards" = "#0072B2",
+      "Excluding discards" = "#D55E00",
+      "Excluding selected regions and discards" = "#009E73"
+    )
+  ) +
+  scale_linetype_manual(
+    values = c(
+      "Including discards" = "solid",
+      "Excluding discards" = "dashed",
+      "Excluding selected regions and discards" = "dotdash"
+    )
+  ) +
+  scale_x_continuous(
+    breaks = seq(1950, 2010, by = 10)
+  ) +
+  labs(
+    title = "Long-term Trends in Global Marine Fisheries Catch",
+    subtitle = "1950–2010",
+    x = "Year",
+    y = NULL,
+    colour = NULL,
+    linetype = NULL,
+    caption = "Data source: Pauly and Zeller (2016)."
+  ) +
+  guides(
+    colour = guide_legend(nrow = 2, byrow = TRUE),
+    linetype = guide_legend(nrow = 2, byrow = TRUE)
+  ) +
+  theme_minimal() +
+  theme(
+    legend.position = "bottom",
+    legend.box = "vertical",
+    strip.text = element_text(face = "bold", size = 11),
+    plot.title = element_text(face = "bold"),
+    panel.grid.minor = element_blank()
+  )
+
+# Display improved figure
+catch_plot
+```
+
+Figure 2. Changes in global marine fisheries catches and seafood caught per person from 1950 to 2010. Panel A shows reconstructed catches (million tonnes) with and without discards, as well as catches excluding discards and selected regions (United States, New Zealand, Australia and Western Europe). Panel B shows seafood caught per person (kg/person) with and without discards. Different colours and line types are used to distinguish the catch estimates. Adapted from Pauly and Zeller (2016) using the original dataset.
+
+### Export Outputs
+
+```{r}
+# Save improved figure
+ggsave(
+  filename = "../outputs/workshop3/figures/global_fisheries_catch.png",
+  plot = catch_plot,
+  width = 10,
+  height = 8,
+  dpi = 300,
+  bg = "white"
+)
+
+# Save cleaned dataset
+write_csv(
+  catch_clean,
+  "../outputs/workshop3/tables/global_fisheries_catch_clean.csv"
+)
+
+# Save reshaped dataset
+write_csv(
+  catch_long,
+  "../outputs/workshop3/tables/global_fisheries_catch_long.csv"
+)
+```
+
+## References
+
+Pauly, D., & Zeller, D. (2016). Catch reconstructions reveal that global marine fisheries catches are higher than reported and declining. *Nature Communications, 7*, Article 10244. <https://doi.org/10.1038/ncomms10244>
+
+Pauly, D., & Zeller, D. (2016). *Data from: Catch reconstructions reveal that global marine fisheries catches are higher than reported and declining* \[Data set\]. Dryad. <https://doi.org/10.5061/dryad.4s4t1>

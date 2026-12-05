@@ -1,0 +1,306 @@
+year,indicator,value,panel,indicator_label
+1950,per_person_with_discards,13.143678336243438,B. Seafood caught per person (kg/person),Including discards
+1950,per_person_without_discards,11.090260962293955,B. Seafood caught per person (kg/person),Excluding discards
+1950,catch_with_discards,30.91339599739862,A. Reconstructed catch (million tonnes),Including discards
+1950,catch_without_discards,25.039226152703307,A. Reconstructed catch (million tonnes),Excluding discards
+1950,catch_excluding_regions,18.593112726888407,A. Reconstructed catch (million tonnes),Excluding selected regions and discards
+1951,per_person_with_discards,13.57639949447768,B. Seafood caught per person (kg/person),Including discards
+1951,per_person_without_discards,11.521369389797972,B. Seafood caught per person (kg/person),Excluding discards
+1951,catch_with_discards,32.96325607869694,A. Reconstructed catch (million tonnes),Including discards
+1951,catch_without_discards,26.685030756112123,A. Reconstructed catch (million tonnes),Excluding discards
+1951,catch_excluding_regions,19.916834166984724,A. Reconstructed catch (million tonnes),Excluding selected regions and discards
+1952,per_person_with_discards,14.10518219952212,B. Seafood caught per person (kg/person),Including discards
+1952,per_person_without_discards,11.729719063040465,B. Seafood caught per person (kg/person),Excluding discards
+1952,catch_with_discards,34.988061687431774,A. Reconstructed catch (million tonnes),Including discards
+1952,catch_without_discards,27.757750558331765,A. Reconstructed catch (million tonnes),Excluding discards
+1952,catch_excluding_regions,20.948052758836493,A. Reconstructed catch (million tonnes),Excluding selected regions and discards
+1953,per_person_with_discards,14.20171922677942,B. Seafood caught per person (kg/person),Including discards
+1953,per_person_without_discards,11.894711457372374,B. Seafood caught per person (kg/person),Excluding discards
+1953,catch_with_discards,35.851178977977696,A. Reconstructed catch (million tonnes),Including discards
+1953,catch_without_discards,28.67824169095696,A. Reconstructed catch (million tonnes),Excluding discards
+1953,catch_excluding_regions,21.919206270473083,A. Reconstructed catch (million tonnes),Excluding selected regions and discards
+1954,per_person_with_discards,15.015630999201493,B. Seafood caught per person (kg/person),Including discards
+1954,per_person_without_discards,12.465102128319131,B. Seafood caught per person (kg/person),Excluding discards
+1954,catch_with_discards,38.77960621306471,A. Reconstructed catch (million tonnes),Including discards
+1954,catch_without_discards,30.766675774890924,A. Reconstructed catch (million tonnes),Excluding discards
+1954,catch_excluding_regions,23.39404167631683,A. Reconstructed catch (million tonnes),Excluding selected regions and discards
+1955,per_person_with_discards,15.781731645480788,B. Seafood caught per person (kg/person),Including discards
+1955,per_person_without_discards,13.141316391432818,B. Seafood caught per person (kg/person),Excluding discards
+1955,catch_with_discards,39.9394094517319,A. Reconstructed catch (million tonnes),Including discards
+1955,catch_without_discards,31.599230034239323,A. Reconstructed catch (million tonnes),Excluding discards
+1955,catch_excluding_regions,24.39154103828904,A. Reconstructed catch (million tonnes),Excluding selected regions and discards
+1956,per_person_with_discards,16.26066995961184,B. Seafood caught per person (kg/person),Including discards
+1956,per_person_without_discards,13.51724419757574,B. Seafood caught per person (kg/person),Excluding discards
+1956,catch_with_discards,42.27641963062463,A. Reconstructed catch (million tonnes),Including discards
+1956,catch_without_discards,33.58386825216959,A. Reconstructed catch (million tonnes),Excluding discards
+1956,catch_excluding_regions,25.85063101752371,A. Reconstructed catch (million tonnes),Excluding selected regions and discards
+1957,per_person_with_discards,16.480917317092665,B. Seafood caught per person (kg/person),Including discards
+1957,per_person_without_discards,13.648155753287211,B. Seafood caught per person (kg/person),Excluding discards
+1957,catch_with_discards,42.90631347722555,A. Reconstructed catch (million tonnes),Including discards
+1957,catch_without_discards,33.90758125684553,A. Reconstructed catch (million tonnes),Excluding discards
+1957,catch_excluding_regions,26.341203869978976,A. Reconstructed catch (million tonnes),Excluding selected regions and discards
+1958,per_person_with_discards,16.52992642219368,B. Seafood caught per person (kg/person),Including discards
+1958,per_person_without_discards,13.673732527545477,B. Seafood caught per person (kg/person),Excluding discards
+1958,catch_with_discards,43.49063825704346,A. Reconstructed catch (million tonnes),Including discards
+1958,catch_without_discards,34.23464636646352,A. Reconstructed catch (million tonnes),Excluding discards
+1958,catch_excluding_regions,26.815547330994487,A. Reconstructed catch (million tonnes),Excluding selected regions and discards
+1959,per_person_with_discards,17.592588202311713,B. Seafood caught per person (kg/person),Including discards
+1959,per_person_without_discards,14.594418449855716,B. Seafood caught per person (kg/person),Excluding discards
+1959,catch_with_discards,47.368396369978285,A. Reconstructed catch (million tonnes),Including discards
+1959,catch_without_discards,37.46039338277484,A. Reconstructed catch (million tonnes),Excluding discards
+1959,catch_excluding_regions,29.58069553788253,A. Reconstructed catch (million tonnes),Excluding selected regions and discards
+1960,per_person_with_discards,18.78636401756864,B. Seafood caught per person (kg/person),Including discards
+1960,per_person_without_discards,15.542100247263907,B. Seafood caught per person (kg/person),Excluding discards
+1960,catch_with_discards,51.29358299447992,A. Reconstructed catch (million tonnes),Including discards
+1960,catch_without_discards,40.39743747836802,A. Reconstructed catch (million tonnes),Excluding discards
+1960,catch_excluding_regions,32.793376531311374,A. Reconstructed catch (million tonnes),Excluding selected regions and discards
+1961,per_person_with_discards,20.487949925299684,B. Seafood caught per person (kg/person),Including discards
+1961,per_person_without_discards,16.937779414026412,B. Seafood caught per person (kg/person),Excluding discards
+1961,catch_with_discards,56.977496392553654,A. Reconstructed catch (million tonnes),Including discards
+1961,catch_without_discards,45.26453573402124,A. Reconstructed catch (million tonnes),Excluding discards
+1961,catch_excluding_regions,37.13306082314308,A. Reconstructed catch (million tonnes),Excluding selected regions and discards
+1962,per_person_with_discards,21.15660288553141,B. Seafood caught per person (kg/person),Including discards
+1962,per_person_without_discards,17.687617626993433,B. Seafood caught per person (kg/person),Excluding discards
+1962,catch_with_discards,60.23613557590728,A. Reconstructed catch (million tonnes),Including discards
+1962,catch_without_discards,48.75049009614127,A. Reconstructed catch (million tonnes),Excluding discards
+1962,catch_excluding_regions,40.69807554660714,A. Reconstructed catch (million tonnes),Excluding selected regions and discards
+1963,per_person_with_discards,21.84123318407859,B. Seafood caught per person (kg/person),Including discards
+1963,per_person_without_discards,18.1901508201779,B. Seafood caught per person (kg/person),Excluding discards
+1963,catch_with_discards,63.65010213613519,A. Reconstructed catch (million tonnes),Including discards
+1963,catch_without_discards,51.317914783563005,A. Reconstructed catch (million tonnes),Excluding discards
+1963,catch_excluding_regions,43.25044928242449,A. Reconstructed catch (million tonnes),Excluding selected regions and discards
+1964,per_person_with_discards,23.07657425677323,B. Seafood caught per person (kg/person),Including discards
+1964,per_person_without_discards,19.344851673586046,B. Seafood caught per person (kg/person),Excluding discards
+1964,catch_with_discards,69.97659964430196,A. Reconstructed catch (million tonnes),Including discards
+1964,catch_without_discards,57.04466202182798,A. Reconstructed catch (million tonnes),Excluding discards
+1964,catch_excluding_regions,48.75395812359958,A. Reconstructed catch (million tonnes),Excluding selected regions and discards
+1965,per_person_with_discards,22.869233653472694,B. Seafood caught per person (kg/person),Including discards
+1965,per_person_without_discards,18.968290020628825,B. Seafood caught per person (kg/person),Excluding discards
+1965,catch_with_discards,70.0045512181499,A. Reconstructed catch (million tonnes),Including discards
+1965,catch_without_discards,56.408859377485435,A. Reconstructed catch (million tonnes),Excluding discards
+1965,catch_excluding_regions,47.61824456932436,A. Reconstructed catch (million tonnes),Excluding selected regions and discards
+1966,per_person_with_discards,23.722715451494295,B. Seafood caught per person (kg/person),Including discards
+1966,per_person_without_discards,19.94859980093402,B. Seafood caught per person (kg/person),Excluding discards
+1966,catch_with_discards,74.57694846602752,A. Reconstructed catch (million tonnes),Including discards
+1966,catch_without_discards,61.22105074933394,A. Reconstructed catch (million tonnes),Excluding discards
+1966,catch_excluding_regions,52.07535831048277,A. Reconstructed catch (million tonnes),Excluding selected regions and discards
+1967,per_person_with_discards,24.789115121884663,B. Seafood caught per person (kg/person),Including discards
+1967,per_person_without_discards,21.038781746048308,B. Seafood caught per person (kg/person),Excluding discards
+1967,catch_with_discards,80.10840038745259,A. Reconstructed catch (million tonnes),Including discards
+1967,catch_without_discards,66.55859995149699,A. Reconstructed catch (million tonnes),Excluding discards
+1967,catch_excluding_regions,57.40258227322754,A. Reconstructed catch (million tonnes),Excluding selected regions and discards
+1968,per_person_with_discards,26.106485532543818,B. Seafood caught per person (kg/person),Including discards
+1968,per_person_without_discards,22.371726910553644,B. Seafood caught per person (kg/person),Excluding discards
+1968,catch_with_discards,86.16798356568317,A. Reconstructed catch (million tonnes),Including discards
+1968,catch_without_discards,72.29696578967899,A. Reconstructed catch (million tonnes),Excluding discards
+1968,catch_excluding_regions,63.2902517308694,A. Reconstructed catch (million tonnes),Excluding selected regions and discards
+1969,per_person_with_discards,24.30308655066998,B. Seafood caught per person (kg/person),Including discards
+1969,per_person_without_discards,20.97617448532777,B. Seafood caught per person (kg/person),Excluding discards
+1969,catch_with_discards,81.93511974245028,A. Reconstructed catch (million tonnes),Including discards
+1969,catch_without_discards,69.17323566879793,A. Reconstructed catch (million tonnes),Excluding discards
+1969,catch_excluding_regions,60.40406819225657,A. Reconstructed catch (million tonnes),Excluding selected regions and discards
+1970,per_person_with_discards,25.659118250883083,B. Seafood caught per person (kg/person),Including discards
+1970,per_person_without_discards,22.41839550027182,B. Seafood caught per person (kg/person),Excluding discards
+1970,catch_with_discards,88.4196022801468,A. Reconstructed catch (million tonnes),Including discards
+1970,catch_without_discards,75.66476115456337,A. Reconstructed catch (million tonnes),Excluding discards
+1970,catch_excluding_regions,66.40115342706288,A. Reconstructed catch (million tonnes),Excluding selected regions and discards
+1971,per_person_with_discards,24.99825561953107,B. Seafood caught per person (kg/person),Including discards
+1971,per_person_without_discards,21.83489266802262,B. Seafood caught per person (kg/person),Excluding discards
+1971,catch_with_discards,87.86247849008446,A. Reconstructed catch (million tonnes),Including discards
+1971,catch_without_discards,75.17667316773846,A. Reconstructed catch (million tonnes),Excluding discards
+1971,catch_excluding_regions,65.50478598139448,A. Reconstructed catch (million tonnes),Excluding selected regions and discards
+1972,per_person_with_discards,22.768973723908115,B. Seafood caught per person (kg/person),Including discards
+1972,per_person_without_discards,19.87340077150052,B. Seafood caught per person (kg/person),Excluding discards
+1972,catch_with_discards,81.40749566857295,A. Reconstructed catch (million tonnes),Including discards
+1972,catch_without_discards,69.04951604596714,A. Reconstructed catch (million tonnes),Excluding discards
+1972,catch_excluding_regions,59.00230189301723,A. Reconstructed catch (million tonnes),Excluding selected regions and discards
+1973,per_person_with_discards,22.653202397992114,B. Seafood caught per person (kg/person),Including discards
+1973,per_person_without_discards,19.85810229272164,B. Seafood caught per person (kg/person),Excluding discards
+1973,catch_with_discards,81.53396514411557,A. Reconstructed catch (million tonnes),Including discards
+1973,catch_without_discards,69.50278910617594,A. Reconstructed catch (million tonnes),Excluding discards
+1973,catch_excluding_regions,59.326529129052155,A. Reconstructed catch (million tonnes),Excluding selected regions and discards
+1974,per_person_with_discards,23.438764188084498,B. Seafood caught per person (kg/person),Including discards
+1974,per_person_without_discards,20.816915823868452,B. Seafood caught per person (kg/person),Excluding discards
+1974,catch_with_discards,85.89600714056223,A. Reconstructed catch (million tonnes),Including discards
+1974,catch_without_discards,74.47957328567568,A. Reconstructed catch (million tonnes),Excluding discards
+1974,catch_excluding_regions,64.36334065660316,A. Reconstructed catch (million tonnes),Excluding selected regions and discards
+1975,per_person_with_discards,23.048193638233574,B. Seafood caught per person (kg/person),Including discards
+1975,per_person_without_discards,20.519545042548753,B. Seafood caught per person (kg/person),Excluding discards
+1975,catch_with_discards,85.00342994261983,A. Reconstructed catch (million tonnes),Including discards
+1975,catch_without_discards,73.69034977969265,A. Reconstructed catch (million tonnes),Excluding discards
+1975,catch_excluding_regions,63.16432273172435,A. Reconstructed catch (million tonnes),Excluding selected regions and discards
+1976,per_person_with_discards,23.415294842859634,B. Seafood caught per person (kg/person),Including discards
+1976,per_person_without_discards,21.024551807553777,B. Seafood caught per person (kg/person),Excluding discards
+1976,catch_with_discards,88.48485717620615,A. Reconstructed catch (million tonnes),Including discards
+1976,catch_without_discards,77.38900150423343,A. Reconstructed catch (million tonnes),Excluding discards
+1976,catch_excluding_regions,65.86225911025355,A. Reconstructed catch (million tonnes),Excluding selected regions and discards
+1977,per_person_with_discards,23.042213856129337,B. Seafood caught per person (kg/person),Including discards
+1977,per_person_without_discards,20.70236029027676,B. Seafood caught per person (kg/person),Excluding discards
+1977,catch_with_discards,88.74014256239347,A. Reconstructed catch (million tonnes),Including discards
+1977,catch_without_discards,77.85041399610455,A. Reconstructed catch (million tonnes),Excluding discards
+1977,catch_excluding_regions,65.64325472554401,A. Reconstructed catch (million tonnes),Excluding selected regions and discards
+1978,per_person_with_discards,23.9889569405747,B. Seafood caught per person (kg/person),Including discards
+1978,per_person_without_discards,21.727699804052218,B. Seafood caught per person (kg/person),Excluding discards
+1978,catch_with_discards,92.57506342034806,A. Reconstructed catch (million tonnes),Including discards
+1978,catch_without_discards,81.70292728357325,A. Reconstructed catch (million tonnes),Excluding discards
+1978,catch_excluding_regions,69.69116620924798,A. Reconstructed catch (million tonnes),Excluding selected regions and discards
+1979,per_person_with_discards,22.72637937656555,B. Seafood caught per person (kg/person),Including discards
+1979,per_person_without_discards,20.51397132758515,B. Seafood caught per person (kg/person),Excluding discards
+1979,catch_with_discards,90.28564020263931,A. Reconstructed catch (million tonnes),Including discards
+1979,catch_without_discards,79.57776272292469,A. Reconstructed catch (million tonnes),Excluding discards
+1979,catch_excluding_regions,67.70507156769955,A. Reconstructed catch (million tonnes),Excluding selected regions and discards
+1980,per_person_with_discards,22.349288198812538,B. Seafood caught per person (kg/person),Including discards
+1980,per_person_without_discards,20.245717476552763,B. Seafood caught per person (kg/person),Excluding discards
+1980,catch_with_discards,90.35949754525672,A. Reconstructed catch (million tonnes),Including discards
+1980,catch_without_discards,79.85926630225636,A. Reconstructed catch (million tonnes),Excluding discards
+1980,catch_excluding_regions,67.82371109631124,A. Reconstructed catch (million tonnes),Excluding selected regions and discards
+1981,per_person_with_discards,22.710845680552453,B. Seafood caught per person (kg/person),Including discards
+1981,per_person_without_discards,20.52409059291503,B. Seafood caught per person (kg/person),Excluding discards
+1981,catch_with_discards,93.47196906603884,A. Reconstructed catch (million tonnes),Including discards
+1981,catch_without_discards,82.48750691274216,A. Reconstructed catch (million tonnes),Excluding discards
+1981,catch_excluding_regions,70.42995996126427,A. Reconstructed catch (million tonnes),Excluding selected regions and discards
+1982,per_person_with_discards,23.7986963882695,B. Seafood caught per person (kg/person),Including discards
+1982,per_person_without_discards,21.38468787752679,B. Seafood caught per person (kg/person),Excluding discards
+1982,catch_with_discards,100.16437887646842,A. Reconstructed catch (million tonnes),Including discards
+1982,catch_without_discards,87.66693707352833,A. Reconstructed catch (million tonnes),Excluding discards
+1982,catch_excluding_regions,75.89290724212636,A. Reconstructed catch (million tonnes),Excluding selected regions and discards
+1983,per_person_with_discards,23.16120370598201,B. Seafood caught per person (kg/person),Including discards
+1983,per_person_without_discards,20.805711758595503,B. Seafood caught per person (kg/person),Excluding discards
+1983,catch_with_discards,98.42705863207695,A. Reconstructed catch (million tonnes),Including discards
+1983,catch_without_discards,86.03858519276835,A. Reconstructed catch (million tonnes),Excluding discards
+1983,catch_excluding_regions,74.13034731784377,A. Reconstructed catch (million tonnes),Excluding selected regions and discards
+1984,per_person_with_discards,24.113186579515634,B. Seafood caught per person (kg/person),Including discards
+1984,per_person_without_discards,21.672497907260247,B. Seafood caught per person (kg/person),Excluding discards
+1984,catch_with_discards,105.53841893030558,A. Reconstructed catch (million tonnes),Including discards
+1984,catch_without_discards,91.61158208453287,A. Reconstructed catch (million tonnes),Excluding discards
+1984,catch_excluding_regions,78.89720935873385,A. Reconstructed catch (million tonnes),Excluding selected regions and discards
+1985,per_person_with_discards,24.350642536707934,B. Seafood caught per person (kg/person),Including discards
+1985,per_person_without_discards,21.840220178956866,B. Seafood caught per person (kg/person),Excluding discards
+1985,catch_with_discards,109.57768899165956,A. Reconstructed catch (million tonnes),Including discards
+1985,catch_without_discards,94.87135473673608,A. Reconstructed catch (million tonnes),Excluding discards
+1985,catch_excluding_regions,82.06753381878372,A. Reconstructed catch (million tonnes),Excluding selected regions and discards
+1986,per_person_with_discards,24.878218442750153,B. Seafood caught per person (kg/person),Including discards
+1986,per_person_without_discards,22.379356358812437,B. Seafood caught per person (kg/person),Excluding discards
+1986,catch_with_discards,115.00054056619149,A. Reconstructed catch (million tonnes),Including discards
+1986,catch_without_discards,99.90889937341409,A. Reconstructed catch (million tonnes),Excluding discards
+1986,catch_excluding_regions,86.9525215646378,A. Reconstructed catch (million tonnes),Excluding selected regions and discards
+1987,per_person_with_discards,24.839244397229542,B. Seafood caught per person (kg/person),Including discards
+1987,per_person_without_discards,22.34925835523477,B. Seafood caught per person (kg/person),Excluding discards
+1987,catch_with_discards,117.87050086500682,A. Reconstructed catch (million tonnes),Including discards
+1987,catch_without_discards,102.20061174425311,A. Reconstructed catch (million tonnes),Excluding discards
+1987,catch_excluding_regions,88.75013201135631,A. Reconstructed catch (million tonnes),Excluding selected regions and discards
+1988,per_person_with_discards,24.67735642346206,B. Seafood caught per person (kg/person),Including discards
+1988,per_person_without_discards,22.27997399905802,B. Seafood caught per person (kg/person),Excluding discards
+1988,catch_with_discards,121.5961740277556,A. Reconstructed catch (million tonnes),Including discards
+1988,catch_without_discards,105.51694731825972,A. Reconstructed catch (million tonnes),Excluding discards
+1988,catch_excluding_regions,91.46852471504232,A. Reconstructed catch (million tonnes),Excluding selected regions and discards
+1989,per_person_with_discards,24.362927727355636,B. Seafood caught per person (kg/person),Including discards
+1989,per_person_without_discards,21.88327721669368,B. Seafood caught per person (kg/person),Excluding discards
+1989,catch_with_discards,123.5849843307829,A. Reconstructed catch (million tonnes),Including discards
+1989,catch_without_discards,106.62225730889807,A. Reconstructed catch (million tonnes),Excluding discards
+1989,catch_excluding_regions,93.08666971922861,A. Reconstructed catch (million tonnes),Excluding selected regions and discards
+1990,per_person_with_discards,23.07049235681025,B. Seafood caught per person (kg/person),Including discards
+1990,per_person_without_discards,20.624532545940212,B. Seafood caught per person (kg/person),Excluding discards
+1990,catch_with_discards,119.8368081897711,A. Reconstructed catch (million tonnes),Including discards
+1990,catch_without_discards,103.137929249948,A. Reconstructed catch (million tonnes),Excluding discards
+1990,catch_excluding_regions,90.42569928174603,A. Reconstructed catch (million tonnes),Excluding selected regions and discards
+1991,per_person_with_discards,22.558034701755318,B. Seafood caught per person (kg/person),Including discards
+1991,per_person_without_discards,20.153477996034137,B. Seafood caught per person (kg/person),Excluding discards
+1991,catch_with_discards,118.57972042807513,A. Reconstructed catch (million tonnes),Including discards
+1991,catch_without_discards,102.13812975806499,A. Reconstructed catch (million tonnes),Excluding discards
+1991,catch_excluding_regions,89.0045541336617,A. Reconstructed catch (million tonnes),Excluding selected regions and discards
+1992,per_person_with_discards,22.86810905198168,B. Seafood caught per person (kg/person),Including discards
+1992,per_person_without_discards,20.560569087925668,B. Seafood caught per person (kg/person),Excluding discards
+1992,catch_with_discards,120.78094113905253,A. Reconstructed catch (million tonnes),Including discards
+1992,catch_without_discards,105.06307215054143,A. Reconstructed catch (million tonnes),Excluding discards
+1992,catch_excluding_regions,90.97825788550226,A. Reconstructed catch (million tonnes),Excluding selected regions and discards
+1993,per_person_with_discards,22.533775442955832,B. Seafood caught per person (kg/person),Including discards
+1993,per_person_without_discards,20.341512604754723,B. Seafood caught per person (kg/person),Excluding discards
+1993,catch_with_discards,120.71631268414127,A. Reconstructed catch (million tonnes),Including discards
+1993,catch_without_discards,105.59754477959665,A. Reconstructed catch (million tonnes),Excluding discards
+1993,catch_excluding_regions,91.31331199653442,A. Reconstructed catch (million tonnes),Excluding selected regions and discards
+1994,per_person_with_discards,23.201610534051138,B. Seafood caught per person (kg/person),Including discards
+1994,per_person_without_discards,21.08697869695887,B. Seafood caught per person (kg/person),Excluding discards
+1994,catch_with_discards,126.57088229161225,A. Reconstructed catch (million tonnes),Including discards
+1994,catch_without_discards,112.11334397333235,A. Reconstructed catch (million tonnes),Excluding discards
+1994,catch_excluding_regions,97.72879880628903,A. Reconstructed catch (million tonnes),Excluding selected regions and discards
+1995,per_person_with_discards,22.99042653323858,B. Seafood caught per person (kg/person),Including discards
+1995,per_person_without_discards,20.885673261088666,B. Seafood caught per person (kg/person),Excluding discards
+1995,catch_with_discards,126.69119014141675,A. Reconstructed catch (million tonnes),Including discards
+1995,catch_without_discards,112.28516844561133,A. Reconstructed catch (million tonnes),Excluding discards
+1995,catch_excluding_regions,97.96286804887356,A. Reconstructed catch (million tonnes),Excluding selected regions and discards
+1996,per_person_with_discards,23.36900801990573,B. Seafood caught per person (kg/person),Including discards
+1996,per_person_without_discards,21.21425974009261,B. Seafood caught per person (kg/person),Excluding discards
+1996,catch_with_discards,130.37606659092566,A. Reconstructed catch (million tonnes),Including discards
+1996,catch_without_discards,115.68687162940317,A. Reconstructed catch (million tonnes),Excluding discards
+1996,catch_excluding_regions,101.78780451894623,A. Reconstructed catch (million tonnes),Excluding selected regions and discards
+1997,per_person_with_discards,22.803441903157925,B. Seafood caught per person (kg/person),Including discards
+1997,per_person_without_discards,20.685279886527972,B. Seafood caught per person (kg/person),Excluding discards
+1997,catch_with_discards,127.74880359773363,A. Reconstructed catch (million tonnes),Including discards
+1997,catch_without_discards,113.42697585797434,A. Reconstructed catch (million tonnes),Excluding discards
+1997,catch_excluding_regions,98.75482049058134,A. Reconstructed catch (million tonnes),Excluding selected regions and discards
+1998,per_person_with_discards,20.853095541401675,B. Seafood caught per person (kg/person),Including discards
+1998,per_person_without_discards,18.95132618061084,B. Seafood caught per person (kg/person),Excluding discards
+1998,catch_with_discards,117.83123080474482,A. Reconstructed catch (million tonnes),Including discards
+1998,catch_without_discards,104.6769704744382,A. Reconstructed catch (million tonnes),Excluding discards
+1998,catch_excluding_regions,90.97566614082001,A. Reconstructed catch (million tonnes),Excluding selected regions and discards
+1999,per_person_with_discards,21.465471842916003,B. Seafood caught per person (kg/person),Including discards
+1999,per_person_without_discards,19.6362389787009,B. Seafood caught per person (kg/person),Excluding discards
+1999,catch_with_discards,122.63724581572659,A. Reconstructed catch (million tonnes),Including discards
+1999,catch_without_discards,110.21112187993212,A. Reconstructed catch (million tonnes),Excluding discards
+1999,catch_excluding_regions,96.95610710123391,A. Reconstructed catch (million tonnes),Excluding selected regions and discards
+2000,per_person_with_discards,21.446887399922986,B. Seafood caught per person (kg/person),Including discards
+2000,per_person_without_discards,19.646388049863273,B. Seafood caught per person (kg/person),Excluding discards
+2000,catch_with_discards,124.07608586935105,A. Reconstructed catch (million tonnes),Including discards
+2000,catch_without_discards,112.08995415593009,A. Reconstructed catch (million tonnes),Excluding discards
+2000,catch_excluding_regions,98.7144943322913,A. Reconstructed catch (million tonnes),Excluding selected regions and discards
+2001,per_person_with_discards,20.5504795078002,B. Seafood caught per person (kg/person),Including discards
+2001,per_person_without_discards,18.845015517994085,B. Seafood caught per person (kg/person),Excluding discards
+2001,catch_with_discards,120.47970863895758,A. Reconstructed catch (million tonnes),Including discards
+2001,catch_without_discards,108.97325713337474,A. Reconstructed catch (million tonnes),Excluding discards
+2001,catch_excluding_regions,95.37129398923554,A. Reconstructed catch (million tonnes),Excluding selected regions and discards
+2002,per_person_with_discards,20.16264698194576,B. Seafood caught per person (kg/person),Including discards
+2002,per_person_without_discards,18.58343315859907,B. Seafood caught per person (kg/person),Excluding discards
+2002,catch_with_discards,119.53941391620475,A. Reconstructed catch (million tonnes),Including discards
+2002,catch_without_discards,108.74775367815482,A. Reconstructed catch (million tonnes),Excluding discards
+2002,catch_excluding_regions,95.27087973649587,A. Reconstructed catch (million tonnes),Excluding selected regions and discards
+2003,per_person_with_discards,19.58843196604184,B. Seafood caught per person (kg/person),Including discards
+2003,per_person_without_discards,18.03196382505811,B. Seafood caught per person (kg/person),Excluding discards
+2003,catch_with_discards,116.94271907035925,A. Reconstructed catch (million tonnes),Including discards
+2003,catch_without_discards,106.15986591624895,A. Reconstructed catch (million tonnes),Excluding discards
+2003,catch_excluding_regions,93.52995800161733,A. Reconstructed catch (million tonnes),Excluding selected regions and discards
+2004,per_person_with_discards,20.086994966998557,B. Seafood caught per person (kg/person),Including discards
+2004,per_person_without_discards,18.63425503969703,B. Seafood caught per person (kg/person),Excluding discards
+2004,catch_with_discards,121.80527162334944,A. Reconstructed catch (million tonnes),Including discards
+2004,catch_without_discards,111.41733271236515,A. Reconstructed catch (million tonnes),Excluding discards
+2004,catch_excluding_regions,98.84346484174843,A. Reconstructed catch (million tonnes),Excluding selected regions and discards
+2005,per_person_with_discards,19.528444133913617,B. Seafood caught per person (kg/person),Including discards
+2005,per_person_without_discards,18.122565233193026,B. Seafood caught per person (kg/person),Excluding discards
+2005,catch_with_discards,119.22436646063662,A. Reconstructed catch (million tonnes),Including discards
+2005,catch_without_discards,109.20983641765716,A. Reconstructed catch (million tonnes),Excluding discards
+2005,catch_excluding_regions,97.3883133112848,A. Reconstructed catch (million tonnes),Excluding selected regions and discards
+2006,per_person_with_discards,18.41014505927305,B. Seafood caught per person (kg/person),Including discards
+2006,per_person_without_discards,17.10308357969107,B. Seafood caught per person (kg/person),Excluding discards
+2006,catch_with_discards,114.01244465364812,A. Reconstructed catch (million tonnes),Including discards
+2006,catch_without_discards,104.48168694978202,A. Reconstructed catch (million tonnes),Excluding discards
+2006,catch_excluding_regions,93.1791364594057,A. Reconstructed catch (million tonnes),Excluding selected regions and discards
+2007,per_person_with_discards,18.03747818484604,B. Seafood caught per person (kg/person),Including discards
+2007,per_person_without_discards,16.727434119767032,B. Seafood caught per person (kg/person),Excluding discards
+2007,catch_with_discards,114.1129410317975,A. Reconstructed catch (million tonnes),Including discards
+2007,catch_without_discards,104.38744925335294,A. Reconstructed catch (million tonnes),Excluding discards
+2007,catch_excluding_regions,93.02303843444544,A. Reconstructed catch (million tonnes),Excluding selected regions and discards
+2008,per_person_with_discards,17.559137893111405,B. Seafood caught per person (kg/person),Including discards
+2008,per_person_without_discards,16.294265609341508,B. Seafood caught per person (kg/person),Excluding discards
+2008,catch_with_discards,111.97804020367413,A. Reconstructed catch (million tonnes),Including discards
+2008,catch_without_discards,102.40913458195413,A. Reconstructed catch (million tonnes),Excluding discards
+2008,catch_excluding_regions,91.74527201561916,A. Reconstructed catch (million tonnes),Excluding selected regions and discards
+2009,per_person_with_discards,17.195434125029514,B. Seafood caught per person (kg/person),Including discards
+2009,per_person_without_discards,15.972319412638067,B. Seafood caught per person (kg/person),Excluding discards
+2009,catch_with_discards,111.36209198091241,A. Reconstructed catch (million tonnes),Including discards
+2009,catch_without_discards,101.99256200591847,A. Reconstructed catch (million tonnes),Excluding discards
+2009,catch_excluding_regions,91.23219430538428,A. Reconstructed catch (million tonnes),Excluding selected regions and discards
+2010,per_person_with_discards,16.750946437245187,B. Seafood caught per person (kg/person),Including discards
+2010,per_person_without_discards,15.509469533172927,B. Seafood caught per person (kg/person),Excluding discards
+2010,catch_with_discards,108.98750819173692,A. Reconstructed catch (million tonnes),Including discards
+2010,catch_without_discards,99.34861994106664,A. Reconstructed catch (million tonnes),Excluding discards
+2010,catch_excluding_regions,88.63969033545722,A. Reconstructed catch (million tonnes),Excluding selected regions and discards
