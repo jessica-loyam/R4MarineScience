@@ -1,0 +1,253 @@
+---
+title: "R4MarineScience_Workshop4"
+subtitle: "Spatial data in R"
+format: html
+editor: visual
+---
+
+# Introduction
+
+This workshop explores the use of R for handling and visualising spatial data. Copepod species richness data collected around Australia and the Southern Ocean will be used to explore spatial patterns and develop thematic maps. The workshop also introduces spatial features, coordinate reference systems and the integration of different spatial layers.
+
+# Setup
+
+```{r}
+#| label: setup
+#| message: false
+#| warning: false
+
+library(tidyverse)
+library(sf)
+library(terra)
+library(tmap)
+library(here)
+
+dir.create(
+  here("outputs", "workshop4", "figures"),
+  recursive = TRUE,
+  showWarnings = FALSE
+)
+
+dir.create(
+  here("outputs", "workshop4", "tables"),
+  recursive = TRUE,
+  showWarnings = FALSE
+)
+
+tmap_mode("plot")
+tmap_style("white")
+```
+
+# Data Import
+
+```{r}
+dat <- read_csv(
+  here("data", "workshop4", "copepods_raw.csv")
+)
+
+glimpse(dat)
+head(dat)
+dim(dat)
+
+colSums(is.na(dat))
+sum(duplicated(dat))
+
+range(dat$longitude, na.rm = TRUE)
+range(dat$latitude, na.rm = TRUE)
+```
+
+The dataset contained 5,313 observations and 11 variables. No missing values or duplicated rows were identified. The coordinates were within valid geographic ranges, with samples extending across Australian waters and the Southern Ocean. All observations were retained for initial data exploration.
+
+# Data Exploration
+
+## Checking Coordinates
+
+```{r}
+coordinate_plot <- ggplot(dat,
+                          aes(x = longitude,
+                              y = latitude,
+                              colour = richness_raw)) +
+  geom_point(size = 0.8) +
+  scale_colour_viridis_c() +
+  labs(
+    title = "Spatial Distribution of Copepod Samples",
+    x = "Longitude (°)",
+    y = "Latitude (°)",
+    colour = "Species richness"
+  ) +
+  theme_minimal()
+
+coordinate_plot
+```
+
+## Species Richness and Latitude
+
+```{r}
+latitude_plot <- ggplot(dat,
+                        aes(x = latitude,
+                            y = richness_raw)) +
+  geom_point(alpha = 0.4, size = 0.8) +
+  geom_smooth() +
+  labs(
+    title = "Copepod Species Richness Across Latitudes",
+    x = "Latitude (°)",
+    y = "Species richness"
+  ) +
+  theme_minimal()
+
+latitude_plot
+```
+
+The spatial distribution of copepod samples follows the routes travelled by the sampling vessels, showing that sampling was not evenly distributed across the study area.
+
+Species richness varied with latitude, with higher average richness observed around 30°S. An unusual change in the distribution of richness values can also be seen around 44°S. Further investigation would be needed to determine whether this pattern is related to biological differences, sampling methods or data processing.
+
+# Spatial Data and Coordinate Reference Systems
+
+```{r}
+# Convert coordinates into spatial point features
+sdat <- st_as_sf(
+  dat,
+  coords = c("longitude", "latitude"),
+  crs = 4326,
+  remove = FALSE
+)
+
+# Examine the coordinate reference system
+crs4326 <- st_crs(4326)
+
+crs4326
+crs4326$Name
+crs4326$wkt
+
+# Examine the spatial feature collection
+sdat
+```
+
+# Thematic Mapping
+
+## Cartography 
+
+```{r}
+#| fig-width: 8
+#| fig-height: 6
+
+plot(sdat["richness_raw"])
+```
+
+```{r}
+#| fig-width: 10
+#| fig-height: 8
+
+plot(sdat)
+```
+
+## Thematic maps for communication 
+
+```{r}
+#| fig-width: 8
+#| fig-height: 6
+
+tm1 <- tm_shape(sdat) +
+  tm_dots(
+    fill = "richness_raw",
+    col = NA,
+    size = 0.05,
+    fill.scale = tm_scale_intervals(
+      values = "YlOrBr"
+    ),
+    fill.legend = tm_legend(
+      title = "richness_raw"
+    )
+  )
+
+tm1
+```
+
+# Mapping Spatial Polygons
+
+```{r}
+# Import Australian landmass
+aus <- st_read(
+  here("data", "workshop4", "spatial-data",
+       "Aussie", "Aussie.shp")
+)
+
+# Import continental shelf
+shelf <- st_read(
+  here("data", "workshop4", "spatial-data",
+       "aus_shelf", "aus_shelf.shp")
+)
+
+# Inspect spatial layers
+aus
+shelf
+```
+
+```{r}
+# Mapping continental shelf 
+tm_shape(shelf) +
+  tm_polygons()
+```
+
+```{r}
+#| fig-width: 8
+#| fig-height: 6
+
+tm2 <- tm_shape(shelf, bbox = sdat) +
+  tm_polygons() +
+  tm_shape(aus) +
+  tm_polygons() +
+  tm_shape(sdat) +
+  tm_dots(size = 0.05)
+
+tm2
+```
+
+# Exploring t_map
+
+```{r}
+tmap_style("beaver")
+tm2
+
+```
+
+```{r}
+# Customise spatial layers and species richness
+final_map <- tm_shape(shelf, bbox = sdat) +
+  tm_polygons(fill = "lightblue") +
+  tm_shape(aus) +
+  tm_polygons(fill = "grey85") +
+  tm_shape(sdat) +
+  tm_dots(
+    fill = "richness_raw",
+    size = 0.03,
+    fill.scale = tm_scale_intervals(
+      values = "viridis"
+    ),
+    fill.legend = tm_legend(
+      title = "Species richness"
+    )
+  )
+
+final_map
+
+```
+
+# Exported Outputs
+
+```{r}
+# Export thematic richness map
+tmap_save(
+  tm1,
+  filename = here("outputs", "workshop4",
+                  "figures", "Richness-map.html")
+)
+
+# Export customised final map
+tmap_save(
+  final_map,
+  filename = here("outputs", "workshop4",
+                  "figures", "Copepod-richness-map.html")
+)
+```
