@@ -37,7 +37,7 @@ dir.create("../outputs/workshop3/tables",
 
 Figure 2 from Pauly and Zeller (2016) was selected because of my interest in fisheries science and understanding how global marine fisheries catches have changed over time. The figure also provides an opportunity to improve how different catch estimates are presented and compared.
 
-![Original Figure 2 from Pauly and Zeller (2016).](../data/workshop3/pauly_zeller_figure2.png){width="85%"}
+![Original Figure 2 from Pauly and Zeller (2016).![Close document tab](data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAASCAYAAABWzo5XAAAAbElEQVR4Xs2RQQrAMAgEfZgf7W9LAguybljJpR3wEse5JOL3ZObDb4x1loDhHbBOFU6i2Ddnw2KNiXcdAXygJlwE8OFVBHDgKrLgSInN4WMe9iXiqIVsTMjH7z/GhNTEibOxQswcYIWYOR/zAjBJfiXh3jZ6AAAAAElFTkSuQmCC){alt="Close document tab"}](../data/workshop3/pauly_zeller_figure2.png){width="85%"}
 
 **Original article:** <https://doi.org/10.1038/ncomms10244>
 
