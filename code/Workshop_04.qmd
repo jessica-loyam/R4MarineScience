@@ -1,7 +1,10 @@
 ---
 title: "R4MarineScience_Workshop4"
 subtitle: "Spatial data in R"
-format: html
+format:
+  html:
+    code-fold: true
+    code-summary: "Show code"
 editor: visual
 ---
 
